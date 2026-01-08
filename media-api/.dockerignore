@@ -1,0 +1,34 @@
+# .dockerignore — media-api
+# Exclude dependencies
+node_modules
+**/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+logs
+
+# OS & editor files
+.DS_Store
+.vscode
+.idea
+
+# Git
+.git
+.gitignore
+
+# Environment and secret files
+.env
+.env.*
+
+# Build/test artifacts
+dist
+build
+coverage
+tmp
+
+# Tests
+test
+tests

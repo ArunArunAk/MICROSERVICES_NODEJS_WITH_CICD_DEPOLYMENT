@@ -1,0 +1,28 @@
+# .gitignore — media-api
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+*.log
+logs/
+
+# Environment
+.env
+.env.*
+.env.local
+
+# Build/test
+dist/
+build/
+coverage/
+
+# Uploads / temp (service-specific suggestion)
+uploads/
+tmp/
+
+# IDE/OS
+.DS_Store
+.vscode/
+.idea/
